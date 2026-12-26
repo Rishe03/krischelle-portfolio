@@ -35,7 +35,7 @@
             <SparkleStar :size="40" class="hero__sparkle--window" />
           </div>
 
-          <ScallopBadge :size="124" class="hero__badge" aria-hidden="true" />
+          <ScallopBadge :size="124" class="hero__badge">BSIT<br />student</ScallopBadge>
           <p class="hero__note">catch me<br />if you code!</p>
           <GumDrop :size="38" class="hero__gum--1" />
           <GumDrop :size="30" class="hero__gum--2" />
