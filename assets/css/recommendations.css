@@ -1,0 +1,96 @@
+/* Recommendations ("Kind words") */
+.recs {
+  padding: 3.5rem 1.25rem 4rem;
+  background: var(--bg-band);
+}
+.recs__inner {
+  width: 100%;
+  max-width: 82rem;
+  margin: 0 auto;
+}
+.recs__title {
+  color: var(--text-on-band);
+}
+.recs__subtitle {
+  margin-top: 0.5rem;
+  color: var(--text-on-band-soft);
+  font-size: 1.0625rem;
+  font-weight: 500;
+}
+.recs__list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+.rec-card {
+  padding: 1.5rem 1.5rem 1.75rem;
+  border-radius: 1.75rem;
+  background: var(--bg-page);
+}
+.rec-card__figure {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  height: 100%;
+}
+.rec-card__mark {
+  display: block;
+  height: 2.25rem;
+  color: var(--jordy);
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 600;
+  line-height: 0.9;
+}
+.rec-card__quote {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.4;
+}
+.rec-card__person {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin-top: auto;
+}
+.rec-card__avatar {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  background: var(--bg-tint);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.rec-card__name {
+  display: block;
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+.rec-card__role {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 768px) {
+  .recs {
+    padding: 4rem 6rem;
+  }
+  .recs__subtitle {
+    font-size: 1.1875rem;
+  }
+  .recs__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+  .rec-card {
+    padding: 2rem 2.25rem 2.25rem;
+  }
+  .rec-card__quote {
+    font-size: 1.4375rem;
+  }
+}

@@ -1,0 +1,54 @@
+/* Certifications */
+.certs {
+  padding: 3.5rem 1.25rem;
+  background: var(--bg-page);
+}
+.certs__inner {
+  width: 100%;
+  max-width: 82rem;
+  margin: 0 auto;
+}
+.certs__list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 2.25rem 2rem;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 1.75rem;
+  background: var(--bg-card);
+  text-align: center;
+}
+.cert-card__image {
+  width: 5.75rem;
+  height: 5.75rem;
+  object-fit: contain;
+}
+.cert-card__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.cert-card__issuer {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+.cert-card__verify {
+  margin-top: auto;
+}
+
+@media (min-width: 768px) {
+  .certs {
+    padding: 6.5rem 6rem;
+  }
+  .certs__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+}
