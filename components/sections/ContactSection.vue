@@ -6,6 +6,21 @@ const socials = [
   { label: 'LinkedIn', href: profile.linkedin },
   { label: 'Facebook', href: profile.facebook }
 ]
+
+// Copies the address, for visitors whose browser has no mail app set up.
+const copyLabel = ref('Copy email')
+let timer: ReturnType<typeof setTimeout> | undefined
+const copyEmail = async () => {
+  try {
+    await navigator.clipboard.writeText(profile.email)
+    copyLabel.value = 'Copied!'
+  } catch {
+    copyLabel.value = 'Copy blocked, select the address instead'
+  }
+  clearTimeout(timer)
+  timer = setTimeout(() => (copyLabel.value = 'Copy email'), 2500)
+}
+onBeforeUnmount(() => clearTimeout(timer))
 </script>
 
 <template>
@@ -36,6 +51,11 @@ const socials = [
         {{ profile.email }}
       </a>
       <ul class="contact__socials">
+        <li>
+          <button type="button" class="btn btn--outline btn--sm" @click="copyEmail">
+            <span aria-live="polite">{{ copyLabel }}</span>
+          </button>
+        </li>
         <li v-for="social in socials" :key="social.label">
           <a
             :href="social.href"
