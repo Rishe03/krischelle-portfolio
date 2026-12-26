@@ -71,7 +71,7 @@
   background: var(--bg-tint);
   box-shadow: var(--shadow-hard-lg);
 }
-/* the live project: keeps its strong color on hover and only rises */
+/* live projects: keep their strong color on hover and only rise */
 .project-card--featured {
   background: var(--bg-strong);
   color: var(--text-on-strong);
@@ -148,5 +148,9 @@
   .project-card {
     padding: 2rem 1.75rem;
     border-radius: 0;
+  }
+  /* thin line between two dark cards that touch */
+  .project-card--featured + .project-card--featured {
+    border-left-color: var(--text-on-strong-soft);
   }
 }

@@ -20,10 +20,10 @@ const holes = Array.from({ length: 26 }, (_, i) => i)
 
       <div class="projects__grid">
         <ProjectCard
-          v-for="(project, index) in projects"
+          v-for="project in projects"
           :key="project.name"
           :project="project"
-          :featured="index === 0"
+          :featured="project.status === 'Live'"
         />
       </div>
 
