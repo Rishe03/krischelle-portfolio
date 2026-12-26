@@ -23,10 +23,16 @@ const current = useActiveSection([
 const activeTab = computed(() =>
   current.value === 'recommendations' ? 'certifications' : current.value
 )
+const activeIndex = computed(() => tabs.findIndex((tab) => tab.id === activeTab.value))
 </script>
 
 <template>
-  <nav class="bottom-nav" aria-label="Sections">
+  <nav class="bottom-nav" aria-label="Sections" :style="{ '--tab': activeIndex }">
+    <!-- one circle that slides to the tab in view -->
+    <span class="bottom-nav__slider" aria-hidden="true">
+      <span class="bottom-nav__bump"></span>
+      <span class="bottom-nav__circle"></span>
+    </span>
     <a
       v-for="tab in tabs"
       :key="tab.id"
@@ -35,13 +41,9 @@ const activeTab = computed(() =>
       :aria-label="tab.label"
       :aria-current="activeTab === tab.id ? 'true' : undefined"
     >
-      <template v-if="activeTab === tab.id">
-        <span class="bottom-nav__bump"></span>
-        <span class="bottom-nav__circle">
-          <AppIcon :name="tab.icon" />
-        </span>
-      </template>
-      <AppIcon v-else :name="tab.icon" />
+      <span class="bottom-nav__icon">
+        <AppIcon :name="tab.icon" />
+      </span>
     </a>
   </nav>
 </template>

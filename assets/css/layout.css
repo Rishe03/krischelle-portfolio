@@ -130,6 +130,20 @@
   width: 2.75rem;
   height: 4rem;
 }
+/* the slider sits on the center of tab number --tab (0 to 5) */
+.bottom-nav__slider {
+  position: absolute;
+  top: 0;
+  left: calc(2.375rem + var(--tab) * (100% - 4.75rem) / 5);
+  transition: left 350ms ease-in-out;
+}
+.bottom-nav__icon {
+  transition: transform 350ms ease-in-out, color 350ms ease-in-out;
+}
+.bottom-nav__tab[aria-current='true'] .bottom-nav__icon {
+  color: var(--navy);
+  transform: translateY(-1.75rem);
+}
 .bottom-nav__bump {
   position: absolute;
   top: -1.8125rem;
