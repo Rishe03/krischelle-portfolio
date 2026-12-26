@@ -4,8 +4,8 @@ import { useActiveSection } from '~/composables/useActiveSection'
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 
 const leftLinks = [
-  { label: 'About', id: 'home' },
-  { label: 'Profile', id: 'about' },
+  { label: 'Home', id: 'home' },
+  { label: 'About', id: 'about' },
   { label: 'Projects', id: 'projects' },
   { label: 'Experience', id: 'experience' }
 ]
