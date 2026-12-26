@@ -3,13 +3,14 @@
 Personal portfolio website of **Krischelle Ann Mernilo**, a BSIT student at Caraga State University.
 Designed in Figma first, then built with Nuxt 3 and plain CSS.
 
-**Live site:** https://krischelle-portfolio.vercel.app  <!-- TODO: replace with your real Vercel URL -->
+**Live site:** https://krischelle-portfolio.vercel.app
 
 ## Features
-- Sections: Home, About/Profile, Projects, Experience & Stack, Certifications, Recommendations, Contact
-- Fully responsive: top navigation on desktop, fixed bottom tab bar on phones
+- Sections: Home, About, Projects, Experience & Stack, Certifications, Recommendations, Contact
+- Fully responsive: top navigation on desktop, fixed bottom tab bar on phones and tablets
 - Light, dark, and system themes with a 3-way toggle (choice is remembered)
-- Scroll-spy navigation that highlights the section you are reading
+- Scroll-spy navigation that highlights the section you are reading, with a sliding circle on the tab bar
+- Copy-email button in the Contact section
 - Content lives in `data/` files and is rendered by reusable Vue components with props
 - Hover, focus, and reduced-motion styles for accessibility
 
@@ -17,6 +18,7 @@ Designed in Figma first, then built with Nuxt 3 and plain CSS.
 | Area | Tools |
 |---|---|
 | Framework | Nuxt 3 (Vue 3) |
+| Language | TypeScript / JavaScript |
 | Styling | Plain CSS: custom properties for theming, Flexbox, Grid, media queries |
 | Theming | @nuxtjs/color-mode |
 | Design | Figma |
