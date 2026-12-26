@@ -20,7 +20,7 @@ const facts = [
         into meaningful projects.
       </p>
       <ul class="about__facts">
-        <li v-for="fact in facts" :key="fact.title" class="about__fact">
+        <li v-for="fact in facts" :key="fact.title" class="about__fact card-hover">
           <p class="about__fact-title">{{ fact.title }}</p>
           <p class="about__fact-caption">{{ fact.caption }}</p>
         </li>
