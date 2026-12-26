@@ -38,6 +38,10 @@
   color: var(--text-secondary);
   font-size: 1rem;
 }
+.cert-card__id {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
 .cert-card__verify {
   margin-top: auto;
 }

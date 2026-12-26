@@ -21,6 +21,7 @@ import { certifications } from '~/data/certifications'
           />
           <h3 class="cert-card__title">{{ cert.title }}</h3>
           <p class="cert-card__issuer">{{ cert.issuer }}</p>
+          <p class="cert-card__id">Credential ID: {{ cert.credential }}</p>
           <a
             class="btn btn--outline btn--sm cert-card__verify"
             :href="cert.href"
