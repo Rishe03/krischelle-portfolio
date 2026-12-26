@@ -1,0 +1,79 @@
+/* Design tokens: colors, fonts, and sizes shared by the whole site.
+   The same names exist in Figma ("Theme" variables) in a Light and Dark mode.*/
+:root {
+  /* brand colors (never change with the theme) */
+  --jordy: #8fb3e2;
+  --navy: #1e2e4f;
+  --blue-deep: #31487a;
+  --lavender: #d9e1f1;
+  --paper: #f7f9fd;
+
+  /* theme colors: light */
+  --bg-page: #f7f9fd;
+  --bg-card: #ffffff;
+  --bg-tint: #d9e1f1;
+  --bg-band: #31487a;
+  --bg-strong: #1e2e4f;
+  --bg-footer: #1e2e4f;
+  --bg-contact: #8fb3e2;
+  --bg-tile: #1e2e4f;
+  --bg-navbar: #1e2e4f;
+  --bg-badge: #31487a;
+  --text-primary: #192338;
+  --text-secondary: #31487a;
+  --text-on-strong: #f7f9fd;
+  --text-on-strong-soft: #d9e1f1;
+  --text-on-band: #f7f9fd;
+  --text-on-band-soft: #d9e1f1;
+  --text-on-footer: #d9e1f1;
+  --text-on-badge: #f7f9fd;
+  --border-strong: #1e2e4f;
+  --border-secondary: #31487a;
+
+  /* fonts */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  /* motion and shadows */
+  --t: 200ms ease-out;
+  --shadow-hard: 0 0.25rem 0 0 var(--border-strong);
+  --shadow-hard-lg: 0 0.5rem 0 0 var(--border-strong);
+
+  /* height of the sticky header (bar + scalloped edge) */
+  --header-h: 5.125rem;
+
+  color-scheme: light;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 5.875rem;
+  }
+}
+
+/* theme colors: dark (the .dark class is added to <html> by @nuxtjs/color-mode) */
+.dark {
+  --bg-page: #192338;
+  --bg-card: #1e2e4f;
+  --bg-tint: #1e2e4f;
+  --bg-band: #31487a;
+  --bg-strong: #8fb3e2;
+  --bg-footer: #0f1829;
+  --bg-contact: #31487a;
+  --bg-tile: #31487a;
+  --bg-navbar: #31487a;
+  --bg-badge: #8fb3e2;
+  --text-primary: #eef3fb;
+  --text-secondary: #a9bde3;
+  --text-on-strong: #192338;
+  --text-on-strong-soft: #31487a;
+  --text-on-band: #f7f9fd;
+  --text-on-band-soft: #d9e1f1;
+  --text-on-footer: #a9bde3;
+  --text-on-badge: #192338;
+  --border-strong: #8fb3e2;
+  --border-secondary: #a9bde3;
+
+  color-scheme: dark;
+}
