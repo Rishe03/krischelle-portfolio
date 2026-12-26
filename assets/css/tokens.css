@@ -40,7 +40,8 @@
   --shadow-hard: 0 0.25rem 0 0 var(--border-strong);
   --shadow-hard-lg: 0 0.5rem 0 0 var(--border-strong);
 
-  /* height of the sticky header (bar + scalloped edge) */
+  /* height of the sticky header: the bar alone, and the bar + scalloped edge */
+  --header-bar: 4rem;
   --header-h: 5.125rem;
 
   color-scheme: light;
@@ -48,6 +49,7 @@
 
 @media (min-width: 1024px) {
   :root {
+    --header-bar: 4.75rem;
     --header-h: 5.875rem;
   }
 }

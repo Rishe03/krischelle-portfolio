@@ -75,8 +75,13 @@ button {
   outline-offset: 0.125rem;
 }
 
-/* anchored sections stop just under the sticky header */
+/* Anchored sections slide up behind the scalloped edge, so the previous section
+   never shows through the gaps between the scallops. */
 section[id] {
+  scroll-margin-top: calc(var(--header-bar) - 1px);
+}
+/* Home starts below the whole header, so it stops there */
+section#home {
   scroll-margin-top: var(--header-h);
 }
 
@@ -100,6 +105,9 @@ section[id] {
 @media (min-width: 768px) {
   .screen {
     min-height: 100vh;
+    min-height: calc(100svh - var(--header-bar) + 1px);
+  }
+  #home.screen {
     min-height: calc(100svh - var(--header-h));
   }
   .screen--center {
