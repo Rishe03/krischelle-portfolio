@@ -1,0 +1,147 @@
+/* About / Profile */
+.about {
+  display: grid;
+  background: var(--bg-page);
+}
+.about__copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3.5rem 1.25rem 2.75rem;
+}
+.about__title {
+  font-size: 2.375rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.about__role {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 1.625rem;
+}
+.about__text {
+  max-width: 36.5rem;
+  margin-top: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.about__facts {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+.about__fact {
+  flex: 1;
+  padding: 0.75rem 0.625rem;
+  border: 2px solid var(--border-strong);
+  border-radius: 1.125rem;
+}
+.about__fact-title {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.about__fact-caption {
+  margin-top: 0.125rem;
+  font-size: 0.5625rem;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+/* stripes + polaroid */
+.about__panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 35rem;
+  overflow: hidden;
+}
+.about__polaroid {
+  position: relative;
+  width: 20rem;
+  padding: 1.25rem 1.25rem 0;
+  border: 2px solid var(--navy);
+  border-radius: 0.625rem;
+  background: #fff;
+}
+.about__tag {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 1;
+  padding: 0.5rem 1.375rem;
+  border-radius: 999px;
+  background: var(--bg-strong);
+  color: var(--text-on-strong);
+  font-family: var(--font-hand);
+  font-size: 1.625rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+}
+.about__photo {
+  width: 17.5rem;
+  height: 18.75rem;
+  border-radius: 0.25rem;
+  object-fit: cover;
+  object-position: top;
+}
+.about__caption {
+  padding: 1rem 0 1.875rem;
+  color: var(--navy);
+  font-family: var(--font-hand);
+  font-size: 1.875rem;
+  line-height: 1.2;
+}
+.about__gum--1 {
+  top: 6rem;
+  right: 4.125rem;
+  color: var(--navy);
+}
+.about__gum--2 {
+  bottom: 4.625rem;
+  left: 3.75rem;
+  color: var(--navy);
+}
+.about__gum--3 {
+  right: 3.625rem;
+  bottom: 5.5rem;
+  color: var(--blue-deep);
+}
+
+@media (min-width: 768px) {
+  .about {
+    grid-template-columns: 880fr 560fr;
+  }
+  .about__copy {
+    padding: 5rem 4.5rem 5rem 6rem;
+  }
+  .about__title {
+    font-size: 3.75rem;
+  }
+  .about__role {
+    font-size: 2.5rem;
+  }
+  .about__text {
+    margin-top: 1.625rem;
+    font-size: 1.1875rem;
+  }
+  .about__facts {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.625rem;
+  }
+  .about__fact {
+    flex: none;
+    padding: 1.1875rem 1.0625rem;
+    border-radius: 1.75rem;
+  }
+  .about__fact-title {
+    font-size: 1rem;
+  }
+  .about__fact-caption {
+    font-size: 0.75rem;
+  }
+}
