@@ -21,7 +21,7 @@ const isLive = computed(() => props.project.status === 'Live')
     <p class="project-card__tags">{{ project.tags }}</p>
     <p class="project-card__text">{{ project.description }}</p>
     <a
-      class="project-card__link"
+      class="btn btn--sm project-card__link"
       :href="project.href"
       target="_blank"
       rel="noopener noreferrer"
