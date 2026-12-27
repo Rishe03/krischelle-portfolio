@@ -3,7 +3,7 @@
 Personal portfolio website of **Krischelle Ann Mernilo**, a BSIT student at Caraga State University.
 Designed in Figma first, then built with Nuxt 3 and plain CSS.
 
-**Live site:** https://krischelle-portfolio.vercel.app
+**Live site:** https://krischelleannmernilo.vercel.app
 
 ## Features
 - Sections: Home, About, Projects, Experience & Stack, Certifications, Recommendations, Contact
